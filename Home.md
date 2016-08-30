@@ -1,4 +1,4 @@
-### #2 2016-05-06 智能契約實作
+### #2 2016-05-06 [智能契約實作](http://www.meetup.com/Taipei-Ethereum-Meetup/events/230310429/)
 
 - Talks
   - Ethereum 白皮書導讀 
@@ -11,7 +11,7 @@
     - by 吳泰霖
     - slide: https://docs.google.com/presentation/d/127jMzY4FstuyGTeF0e_2w6TFg0xTw-HSRd0BILwo6Ms/
 
-### #1 2016-04-01 認識區塊鏈貨幣 Ethereum
+### #1 2016-04-01 [認識區塊鏈貨幣 Ethereum](http://www.meetup.com/Taipei-Ethereum-Meetup/events/227907839/)
 
 - Talks:
   - Ethereum 基礎介紹 
