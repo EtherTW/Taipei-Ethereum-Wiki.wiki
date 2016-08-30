@@ -3,9 +3,12 @@
 - Talks
   - What is Steem and How it works?
     - by Shian 許項涵
+    - [article](https://steemit.com/cn/@shianhian/steemit)
     - [slide](https://www.facebook.com/groups/443751072484739/permalink/556219741237871/)
+    - [video](https://www.youtube.com/watch?v=3JJ4eo0gtHk)
   - What Steemit can do for social network?
     - by YaoChung Hu 胡耀中
+    - [video](https://www.youtube.com/watch?v=Owy_1jfuiC4)
 
 ### #5 2016-08-05 [Hardfork 議題 & Ethereum正向道德論述](http://www.meetup.com/Taipei-Ethereum-Meetup/events/232892747/)
 
