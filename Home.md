@@ -1,3 +1,5 @@
+
+
 ### #6 2016-08-23 [Steemit 101: What is Steem and How it works?](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233302375/)
 
 - Talks
@@ -5,10 +7,10 @@
     - by Shian 許項涵
     - [article](https://steemit.com/cn/@shianhian/steemit)
     - [slide](https://www.facebook.com/groups/443751072484739/permalink/556219741237871/)
-    - [video](https://www.youtube.com/watch?v=3JJ4eo0gtHk)
+    - [video](https://www.youtube.com/watch?v=Owy_1jfuiC4)
   - What Steemit can do for social network?
     - by YaoChung Hu 胡耀中
-    - [video](https://www.youtube.com/watch?v=Owy_1jfuiC4)
+    - [video](https://www.youtube.com/watch?v=3JJ4eo0gtHk)
 
 ### #5 2016-08-05 [Hardfork 議題 & Ethereum正向道德論述](http://www.meetup.com/Taipei-Ethereum-Meetup/events/232892747/)
 
