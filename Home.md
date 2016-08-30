@@ -1,3 +1,14 @@
+### #5 2016-08-05 [Hardfork 議題 & Ethereum正向道德論述](http://www.meetup.com/Taipei-Ethereum-Meetup/events/232892747/)
+
+Talks
+  - 以色龍的道德正論
+    - by 胡耀中
+    - [video](https://www.youtube.com/watch?v=x2HTdKe3Zxo)
+  - Ethereum hard fork 始末
+    - by 謝咏宸
+    - [slide](https://docs.google.com/presentation/d/1l2PL5fWb0AMuEw4VCAe4oiAwMKZD0NwRYUCrCblVFGg/)
+    - [video](https://www.youtube.com/watch?v=nuwyaLIS9zk)
+
 ### #4 2016-07-29 [Scalability 議題](http://www.meetup.com/Taipei-Ethereum-Meetup/events/231988362/)
 
 目前的區塊鏈，若從分散式資料庫的角度來看，能夠提供儲存、讀寫、運算的能力都十分有限。本次兩位講者將從不同的觀點帶大家了解 Scalability 有什麼樣的可能。 
