@@ -1,6 +1,15 @@
+### #6 2016-08-23 [Steemit 101: What is Steem and How it works?](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233302375/)
+
+- Talks
+  - What is Steem and How it works?
+    - by Shian 許項涵
+    - [slide](https://www.facebook.com/groups/443751072484739/permalink/556219741237871/)
+  - What Steemit can do for social network?
+    - by YaoChung Hu 胡耀中
+
 ### #5 2016-08-05 [Hardfork 議題 & Ethereum正向道德論述](http://www.meetup.com/Taipei-Ethereum-Meetup/events/232892747/)
 
-Talks
+- Talks
   - 以色龍的道德正論
     - by 胡耀中
     - [video](https://www.youtube.com/watch?v=x2HTdKe3Zxo)
@@ -13,7 +22,7 @@ Talks
 
 目前的區塊鏈，若從分散式資料庫的角度來看，能夠提供儲存、讀寫、運算的能力都十分有限。本次兩位講者將從不同的觀點帶大家了解 Scalability 有什麼樣的可能。 
 
-Talks
+- Talks
   - bigchaindb 
     - by Vernom Mee
     - [slide](http://www.slideshare.net/FengRenTsai1/introduction-to-bigchaindb)
@@ -38,20 +47,20 @@ Talks
 - Talks
   - Ethereum 白皮書導讀 
     - by 梁智程
-    - slide: http://slides.com/chih-chengliang/eth_white_paper_highlight-8#/
+    - [slide](http://slides.com/chih-chengliang/eth_white_paper_highlight-8#/)
   - 智能契約實作 投影片
     - by 王銘德
-    - slide: http://slides.com/ming-derwang/solidity-tutorial#/
+    - [slide](http://slides.com/ming-derwang/solidity-tutorial#/)
   - Proof of Stake 機制介紹
     - by 吳泰霖
-    - slide: https://docs.google.com/presentation/d/127jMzY4FstuyGTeF0e_2w6TFg0xTw-HSRd0BILwo6Ms/
+    - [slide](https://docs.google.com/presentation/d/127jMzY4FstuyGTeF0e_2w6TFg0xTw-HSRd0BILwo6Ms/)
 
 ### #1 2016-04-01 [認識區塊鏈貨幣 Ethereum](http://www.meetup.com/Taipei-Ethereum-Meetup/events/227907839/)
 
 - Talks:
   - Ethereum 基礎介紹 
     - by Ming-Der Wang
-    - slide: http://slides.com/ming-derwang/deck-1#/
+    - [slide](http://slides.com/ming-derwang/deck-1#/)
   - 介紹 Ethereum 正確發音，區塊鏈 101 與生字介紹
     - by Chih-Cheng Liang
-    - slide: http://slides.com/chih-chengliang/blockchain_intro#/
+    - [slide](http://slides.com/chih-chengliang/blockchain_intro#/)
