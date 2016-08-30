@@ -1,3 +1,15 @@
+
+
+### #3 2016-06-17 [與 Gcoin比較 & TheDAO 探討](http://www.meetup.com/Taipei-Ethereum-Meetup/events/231185867/)
+
+- Talks
+  - Gcoin 與 Ethereum 比較 
+    - by 謝咏宸
+  - TheDAO 揭密
+    - by 王銘德
+    - [slide](http://slides.com/ming-derwang/deck-9)
+    - [video](https://www.youtube.com/watch?v=tF62cBe_etE)
+
 ### #2 2016-05-06 [智能契約實作](http://www.meetup.com/Taipei-Ethereum-Meetup/events/230310429/)
 
 - Talks
