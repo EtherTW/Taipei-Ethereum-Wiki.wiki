@@ -1,4 +1,16 @@
+### #4 2016-07-29 [Scalability 議題](http://www.meetup.com/Taipei-Ethereum-Meetup/events/231988362/)
 
+目前的區塊鏈，若從分散式資料庫的角度來看，能夠提供儲存、讀寫、運算的能力都十分有限。本次兩位講者將從不同的觀點帶大家了解 Scalability 有什麼樣的可能。 
+
+Talks
+  - bigchaindb 
+    - by Vernom Mee
+    - [slide](http://www.slideshare.net/FengRenTsai1/introduction-to-bigchaindb)
+    - [video](https://www.youtube.com/watch?v=wBqLx20CVPI)
+  - 閃電網路/支付通道於Ethereum的基礎介紹
+    - by 陳昶吾
+    - [slide](http://www.slideshare.net/skywalking/introduction-to-lightning-networks)
+    - [video](https://www.youtube.com/watch?v=pW615Yme2Ik)
 
 ### #3 2016-06-17 [與 Gcoin比較 & TheDAO 探討](http://www.meetup.com/Taipei-Ethereum-Meetup/events/231185867/)
 
