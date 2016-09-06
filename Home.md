@@ -1,4 +1,13 @@
 
+### #7 2016-09-02 [智慧合約應用於著作權](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233581837/)
+
+用著作權為例示範智慧合約的撰寫及操作流程。主要有不同合約的結合、在私鏈的操作、撰寫合約的一些小技巧和心得。較偏技術層面，適合有意實際撰寫合約的人。
+
+-Talks
+  - 智慧合約應用於著作權
+    - by 林修平
+    - [video](https://www.youtube.com/watch?v=I3w9HLnDX1Q)
+    - [slide](http://www.slideshare.net/NicholasLin15/copyrightcontractdemo)
 
 ### #6 2016-08-23 [Steemit 101: What is Steem and How it works?](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233302375/)
 
