@@ -8,6 +8,7 @@
     - by 林修平
     - [video](https://www.youtube.com/watch?v=I3w9HLnDX1Q)
     - [slide](http://www.slideshare.net/NicholasLin15/copyrightcontractdemo)
+    - [code](https://github.com/NIC619/solPractice)
 
 ### #6 2016-08-23 [Steemit 101: What is Steem and How it works?](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233302375/)
 
