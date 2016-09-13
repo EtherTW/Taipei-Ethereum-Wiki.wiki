@@ -31,5 +31,5 @@
 - 上傳照片
 - 編輯影片
 - 和講者取得投影片
-- 編輯維基
+- 編輯[維基](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki)
 - 注意 meetup 上的回應
