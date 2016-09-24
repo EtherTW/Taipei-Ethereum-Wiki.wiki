@@ -1,3 +1,14 @@
+### #8 2016-09-13 [Doing business with Blockchain](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233813222/)
+
+- Talks
+  - 共識機制服務（Consensus as a Serves, CaaS）R3 Corda
+    - by 胡耀中
+    - [video](https://www.youtube.com/watch?v=_8VeDfBEl0Q)
+  - Partially Centralized Business Structure
+    - by Christopher Espinal
+    - [slide](http://www.slideshare.net/ChristopherEspinal/uberlike-cryptocurrency-teller-app)
+    - [video](https://www.youtube.com/watch?v=n86Rz0TlrFM)
+
 
 ### #7 2016-09-02 [智慧合約應用於著作權](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233581837/)
 
@@ -6,8 +17,8 @@
 - Talks
   - 智慧合約應用於著作權
     - by 林修平
-    - [video](https://www.youtube.com/watch?v=I3w9HLnDX1Q)
     - [slide](http://www.slideshare.net/NicholasLin15/copyrightcontractdemo)
+    - [video](https://www.youtube.com/watch?v=I3w9HLnDX1Q)
     - [code](https://github.com/NIC619/solPractice)
 
 ### #6 2016-08-23 [Steemit 101: What is Steem and How it works?](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233302375/)
