@@ -3,6 +3,7 @@
 - Talks
   - 共識機制服務（Consensus as a Serves, CaaS）R3 Corda
     - by 胡耀中
+    - [slide](http://www.slideshare.net/alex2649tw/r3-corda)
     - [video](https://www.youtube.com/watch?v=_8VeDfBEl0Q)
   - Partially Centralized Business Structure
     - by Christopher Espinal
