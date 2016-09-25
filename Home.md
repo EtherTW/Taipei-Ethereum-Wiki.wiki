@@ -15,6 +15,7 @@
 ### 我想了解更多 Ethereum  
 
 - 這個聚會所有過去的講題、投影片、影片，全部整理在這個頁面： [All talks](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/All-talks)
+- 本維基頁面的 [學習資源整理](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Learning-Resources)
 
 ### 我想在我的城市成立一個技術聚會
 
