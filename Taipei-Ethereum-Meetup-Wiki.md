@@ -1,7 +1,18 @@
+### Taipei Ethereum Meetup 是什麼？
+
+我們是一群加密貨幣、區塊鏈、智能契約的技術愛好者，藉由每個月舉辦數次的實體聚會促進知識交流。
+
+以下是能和我們交流的方式：
+
+- [實體聚會](meetup.com/Taipei-Ethereum-Meetup/)
+- 線上
+  - [臉書討論團](https://www.facebook.com/groups/443751072484739/)
+  - [實體聚會 Youtube 頻道](https://www.youtube.com/channel/UCVmRAQeesq4TA3rdvbz-IkQ)
+  - [Slack](http://bit.ly/252hNY0) 邀請碼: `decentralized`
 
 ### 我想了解更多 Ethereum  
 
-- 所有過去的講題 [All talks](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/All-talks)
+- 這個聚會所有過去的講題、投影片、影片，全部整理在這個頁面： [All talks](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/All-talks)
 
 ### 我想在我的城市成立一個技術聚會
 
