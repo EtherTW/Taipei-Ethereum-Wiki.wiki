@@ -1,4 +1,6 @@
 # 學習資源
 
+請協助完善這個頁面，任何您看到有趣的東西都能貼在這
+
 - [Ethereum 建議學習路徑](https://github.com/ChihChengLiang/Ethereum_study_guide): 這份清單整理了眾多學習資源
 - [Minimum Viable Block Chain](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/): 從頭實做一個區塊鏈，想 Learn it hard way 的可從這邊開始
