@@ -4,3 +4,8 @@
 
 - [Ethereum 建議學習路徑](https://github.com/ChihChengLiang/Ethereum_study_guide): 這份清單整理了眾多學習資源
 - [Minimum Viable Block Chain](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/): 從頭實做一個區塊鏈，想 Learn it hard way 的可從這邊開始
+
+
+### Ethereum 官方部落格翻譯
+
+- [Vitalik Buterin : 漫談公共區塊鍊和私有區塊鏈](http://gfc.rich4u.net/?page_id=304)
