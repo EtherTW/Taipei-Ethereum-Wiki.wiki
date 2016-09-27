@@ -11,4 +11,5 @@
 
 ### Ethereum 官方部落格翻譯
 
+- [翻譯：通膨、交易費、與數位貨幣的貨幣政策](https://docs.google.com/presentation/d/1tTj5a-wUIpSAG7FQ_V1g0oG8qh73qAiTbFUlmFxffeg/edit)
 - [Vitalik Buterin : 漫談公共區塊鍊和私有區塊鏈](http://gfc.rich4u.net/?page_id=304)
