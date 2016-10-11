@@ -23,3 +23,13 @@
 - [Minimum Viable Block Chain](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/): 從頭實做一個區塊鏈，想 Learn it hard way 的可從這邊開始
 - Illinois 開設之 [ECE/CS 598AM: Cryptocurrency Security, Fall 2016](http://soc1024.ece.illinois.edu/teaching/ece598am/fall2016/)
 - [Bitcoin and Cryptocurrency Technologies](http://bitcoinbook.cs.princeton.edu/) 是 Coursera 課程Bitcoin and Cryptocurrency Technologies 的書和上課影片
+
+# 影片類
+
+## 中文
+
+- 2016-07-17 [高應大-區塊鏈技術暨金融科技應用契機研習營](https://www.youtube.com/channel/UCTAFplPo6Fe1jBaQC41nTmQ/videos?shelf_id=0&sort=dd&view=0) 包含比特幣基礎概念、 Ethereum 簡介、智能合約簡介與私鏈 demo
+
+## 英文
+
+- 2016-02-07 [3 分鐘打造 Dapp](https://www.youtube.com/watch?v=OdN10MnU5gs)
