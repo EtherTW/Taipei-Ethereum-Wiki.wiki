@@ -1,3 +1,14 @@
+### #9 2016-10-04 [DevCon2 Hightlight and Status](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234112437/)
+
+- Talks
+  - devon two highlight
+    - by 胡耀中
+  - Status: A Mobile Light Client Ethereum Messaging App
+    - by Jarrad Hope
+    - official site: https://status.im/
+    - github: https://github.com/status-im
+    - [開發者指南](https://github.com/status-im/status-react/wiki/Developers'-Guide)
+
 ### #8 2016-09-13 [Doing business with Blockchain](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233813222/)
 
 - Talks
