@@ -10,6 +10,7 @@
     - official site: https://status.im/
     - github: https://github.com/status-im
     - [開發者指南](https://github.com/status-im/status-react/wiki/Developers'-Guide)
+    - 專訪 [Interview with Status: A Mobile Light Client Ethereum Messaging App](http://www.ethnews.com/interview-with-status-a-mobile-light-client-ethereum-messaging-app)
 
 ### #8 2016-09-13 [Doing business with Blockchain](http://www.meetup.com/Taipei-Ethereum-Meetup/events/233813222/)
 
