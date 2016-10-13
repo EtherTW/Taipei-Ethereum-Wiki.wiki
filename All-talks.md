@@ -3,8 +3,10 @@
 - Talks
   - devon two highlight
     - by 胡耀中
+    - [video](https://www.youtube.com/watch?v=5J7SbfG6FUI)
   - Status: A Mobile Light Client Ethereum Messaging App
     - by Jarrad Hope
+    - [video](https://www.youtube.com/watch?v=xJkZ2Sef8J4)
     - official site: https://status.im/
     - github: https://github.com/status-im
     - [開發者指南](https://github.com/status-im/status-react/wiki/Developers'-Guide)
