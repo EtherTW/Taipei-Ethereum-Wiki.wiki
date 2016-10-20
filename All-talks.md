@@ -1,3 +1,12 @@
+### #10 2016-10-18 [深入採礦技術 礦機的眉眉角角](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234643301/)
+
+Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹挖礦的細節。 Tom 曾和一群 IC 設計十餘年經驗的工程師，利用台灣完整的 IC 供應鏈優勢，生產晶片、礦機也架資料中心。也曾幫助歐洲客戶開發出全世界最先進的比特幣挖礦晶片，讓客戶變成世界級企業。
+
+- Talks
+  - 深入採礦技術 礦機的眉眉角角
+  - by Tom Soong
+
+
 ### #9 2016-10-04 [DevCon2 Hightlight and Status](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234112437/)
 
 - Talks
