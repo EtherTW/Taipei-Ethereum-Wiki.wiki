@@ -1,3 +1,10 @@
+### #11 2016-10-30 [Vitalik Buterin Keynote Special](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234641329/)
+
+- Talks
+  - Dev workshop
+  - by Vitalik Buterin
+  - [video](https://www.youtube.com/watch?v=MlaLRgUYeLo)
+
 ### #10 2016-10-18 [深入採礦技術 礦機的眉眉角角](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234643301/)
 
 Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹挖礦的細節。 Tom 曾和一群 IC 設計十餘年經驗的工程師，利用台灣完整的 IC 供應鏈優勢，生產晶片、礦機也架資料中心。也曾幫助歐洲客戶開發出全世界最先進的比特幣挖礦晶片，讓客戶變成世界級企業。
