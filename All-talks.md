@@ -1,5 +1,7 @@
 ### #11 2016-10-30 [Vitalik Buterin Keynote Special](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234641329/)
 
+Vitalik Buterin 示範智能合約的開發
+
 - Talks
   - Dev workshop
   - by Vitalik Buterin
