@@ -5,6 +5,7 @@ Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹�
 - Talks
   - 深入採礦技術 礦機的眉眉角角
   - by Tom Soong
+  - [slide](https://github.com/EtherTW/Taipei-Ethereum-Wiki/blob/master/slides/alcheminer_mining.pdf)
   - [video](https://www.youtube.com/watch?v=-inj2knM3tc)
 
 
