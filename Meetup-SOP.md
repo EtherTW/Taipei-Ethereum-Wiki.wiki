@@ -37,7 +37,8 @@
 模板：包含時間地點、 meetup 連結，活動簡單介紹，貼心通知
 
 ```
-【下次 meetup】11/15 7:30 PM at 大安資策會三樓
+下次 meetup：【A Tour of Ethereum Ecosystem】
+11/15 7:30 PM at 大安資策會三樓
 重新介紹 Ethereum ，並介紹幾個平常不容易注意到但很重要的專案
 
 請在 meetup 網頁上報名以收到最新活動通知
