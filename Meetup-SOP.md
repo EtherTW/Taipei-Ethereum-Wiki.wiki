@@ -71,3 +71,8 @@
 - 和講者取得投影片（請講者提供有連結可分享版，例如上傳到 [slideshare](slideshare.net) ）
 - 編輯[維基](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki)
 - 注意 meetup 上的回應
+
+# 留言溝通原則
+
+- 避免情緒發言
+- 提供資訊與脈絡
