@@ -1,3 +1,13 @@
+### #12 2016-11-15 [A Tour of Ethereum Ecosystem](https://www.meetup.com/Taipei-Ethereum-Meetup/events/235265976/)
+
+昶吾會簡單介紹一下乙太坊，接著提到近期非常實務但能見度不高的專案如：乙太坊時鐘、計算市場、 Oracle (TLSnotoary) 等，並說明這些專案的源起、用途、相關開發工具、以及建置測試鏈的方案。
+
+- Talks
+  - A Tour of Ethereum Ecosystem
+  - by 陳昶吾
+  - [slide](https://speakerdeck.com/changwu/a-tour-of-ethereum-ecosystem)
+  - [video](https://www.youtube.com/edit?o=U&video_id=uFBu2P1mwFU) 螢幕錄影、 [video](https://www.youtube.com/watch?v=UeSwkQpyabw) 現場 part 1、 [video](https://www.youtube.com/watch?v=jRR4y8Ul3_s) 現場 part 2
+
 ### #11 2016-10-30 [Vitalik Buterin Keynote Special](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234641329/)
 
 Vitalik Buterin 示範智能合約的開發
