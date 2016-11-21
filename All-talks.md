@@ -6,7 +6,7 @@
   - A Tour of Ethereum Ecosystem
   - by 陳昶吾
   - [slide](https://speakerdeck.com/changwu/a-tour-of-ethereum-ecosystem)
-  - [video](https://www.youtube.com/edit?o=U&video_id=uFBu2P1mwFU) 螢幕錄影、 [video](https://www.youtube.com/watch?v=UeSwkQpyabw) 現場 part 1、 [video](https://www.youtube.com/watch?v=jRR4y8Ul3_s) 現場 part 2
+  - [video](https://www.youtube.com/watch?v=uFBu2P1mwFU&t=3143s) 螢幕錄影、 [video](https://www.youtube.com/watch?v=UeSwkQpyabw) 現場 part 1、 [video](https://www.youtube.com/watch?v=jRR4y8Ul3_s) 現場 part 2
 
 ### #11 2016-10-30 [Vitalik Buterin Keynote Special](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234641329/)
 
