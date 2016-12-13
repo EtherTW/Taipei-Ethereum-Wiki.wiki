@@ -1,12 +1,25 @@
+### #13 2016-12-13 [Blockchain Application and Monetary Policy](https://www.meetup.com/Taipei-Ethereum-Meetup/events/235833454/)
+
+- Talks
+  - Parallel Universe? - Blockchain and Your Application
+    - by Vincent Chu
+    - 區塊鏈技術及智能合約在現實應用中的議題，鏈上、鏈下如何整合，應用系統開發者該如何看待區塊鏈技術？
+    - [slide](http://slides.com/vincentchu/blockchain_n_application#/)
+  - 翻譯：通膨、交易費、與數位貨幣的貨幣政策
+    - by 梁智程
+    - 比特幣有通膨和交易費來獎勵礦工以維護網路安全，但多少才夠呢？ Vitalik 今年七月的文章帶我們思考如何當個區塊鏈央行小總裁。
+    - [slide](https://docs.google.com/presentation/d/1tTj5a-wUIpSAG7FQ_V1g0oG8qh73qAiTbFUlmFxffeg/)
+    - [video](https://www.youtube.com/watch?v=GOD7xu6jPiY)
+
 ### #12 2016-11-15 [A Tour of Ethereum Ecosystem](https://www.meetup.com/Taipei-Ethereum-Meetup/events/235265976/)
 
 昶吾會簡單介紹一下乙太坊，接著提到近期非常實務但能見度不高的專案如：乙太坊時鐘、計算市場、 Oracle (TLSnotoary) 等，並說明這些專案的源起、用途、相關開發工具、以及建置測試鏈的方案。
 
 - Talks
   - A Tour of Ethereum Ecosystem
-  - by 陳昶吾
-  - [slide](https://speakerdeck.com/changwu/a-tour-of-ethereum-ecosystem)
-  - [video](https://www.youtube.com/watch?v=uFBu2P1mwFU&t=3143s) 螢幕錄影、 [video](https://www.youtube.com/watch?v=UeSwkQpyabw) 現場 part 1、 [video](https://www.youtube.com/watch?v=jRR4y8Ul3_s) 現場 part 2
+    - by 陳昶吾
+    - [slide](https://speakerdeck.com/changwu/a-tour-of-ethereum-ecosystem)
+    - [video](https://www.youtube.com/watch?v=uFBu2P1mwFU&t=3143s) 螢幕錄影、 [video](https://www.youtube.com/watch?v=UeSwkQpyabw) 現場 part 1、 [video](https://www.youtube.com/watch?v=jRR4y8Ul3_s) 現場 part 2
 
 ### #11 2016-10-30 [Vitalik Buterin Keynote Special](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234641329/)
 
@@ -14,8 +27,8 @@ Vitalik Buterin 示範智能合約的開發
 
 - Talks
   - Dev workshop
-  - by Vitalik Buterin
-  - [video](https://www.youtube.com/watch?v=MlaLRgUYeLo)
+    - by Vitalik Buterin
+    - [video](https://www.youtube.com/watch?v=MlaLRgUYeLo)
 
 ### #10 2016-10-18 [深入採礦技術 礦機的眉眉角角](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234643301/)
 
@@ -23,9 +36,9 @@ Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹�
 
 - Talks
   - 深入採礦技術 礦機的眉眉角角
-  - by Tom Soong
-  - [slide](https://github.com/EtherTW/Taipei-Ethereum-Wiki/blob/master/slides/alcheminer_mining.pdf)
-  - [video](https://www.youtube.com/watch?v=-inj2knM3tc)
+    - by Tom Soong
+    - [slide](https://github.com/EtherTW/Taipei-Ethereum-Wiki/blob/master/slides/alcheminer_mining.pdf)
+    - [video](https://www.youtube.com/watch?v=-inj2knM3tc)
 
 
 ### #9 2016-10-04 [DevCon2 Hightlight and Status](http://www.meetup.com/Taipei-Ethereum-Meetup/events/234112437/)
@@ -133,5 +146,5 @@ Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹�
     - by Ming-Der Wang
     - [slide](http://slides.com/ming-derwang/deck-1#/)
   - 介紹 Ethereum 正確發音，區塊鏈 101 與生字介紹
-    - by Chih-Cheng Liang
+    - by 梁智程
     - [slide](http://slides.com/chih-chengliang/blockchain_intro#/)
