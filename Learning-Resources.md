@@ -8,6 +8,9 @@
 
 ## 中文類
 
+
+- 2016-12-27 [Formal Verification](https://hackmd.io/s/H1xxp3pF0)
+- 2016-11-26 [訓練課程：如何評估多中心應用與設計智能合約架構](https://docs.google.com/presentation/d/1skVKF69RNGIrsiZR8EcXLKBZGmamNCDnldXhVx1l3fE/)
 - [區塊鏈內部培訓](https://speakerdeck.com/changwu/qu-kuai-lian-nei-bu-pei-xun) by changwu
 - [BLOCKCHAIN 的前世今生與未來](http://www.twse.com.tw/ch/products/broker_service/download/d105061508.pdf) by 杜宏毅
 - [Hsieh Yung-chen 的部落格](https://medium.com/@hsiehyungchen)：裡面有智能合約、Reusable Payment Code、TPS 等重要觀念的科普。
@@ -16,7 +19,7 @@
 
 - [翻譯：通膨、交易費、與數位貨幣的貨幣政策](https://docs.google.com/presentation/d/1tTj5a-wUIpSAG7FQ_V1g0oG8qh73qAiTbFUlmFxffeg/edit)
 - [Vitalik Buterin : 漫談公共區塊鍊和私有區塊鏈](http://gfc.rich4u.net/?page_id=304)
-- 2016-11-26 [訓練課程：如何評估多中心應用與設計智能合約架構](https://docs.google.com/presentation/d/1skVKF69RNGIrsiZR8EcXLKBZGmamNCDnldXhVx1l3fE/)
+
 
 ## 英文類
 
