@@ -16,7 +16,7 @@
 
 - [翻譯：通膨、交易費、與數位貨幣的貨幣政策](https://docs.google.com/presentation/d/1tTj5a-wUIpSAG7FQ_V1g0oG8qh73qAiTbFUlmFxffeg/edit)
 - [Vitalik Buterin : 漫談公共區塊鍊和私有區塊鏈](http://gfc.rich4u.net/?page_id=304)
-
+- 2016-11-26 [訓練課程：如何評估多中心應用與設計智能合約架構](https://docs.google.com/presentation/d/1skVKF69RNGIrsiZR8EcXLKBZGmamNCDnldXhVx1l3fE/)
 
 ## 英文類
 
@@ -29,6 +29,7 @@
 ## 中文
 
 - 2016-07-17 [高應大-區塊鏈技術暨金融科技應用契機研習營](https://www.youtube.com/channel/UCTAFplPo6Fe1jBaQC41nTmQ/videos?shelf_id=0&sort=dd&view=0) 包含比特幣基礎概念、 Ethereum 簡介、智能合約簡介與私鏈 demo
+
 
 ## 英文
 
