@@ -1,3 +1,15 @@
+### #14 2016-12-27 [zkSNARKs and Ethereum next milestone: Metropolis](https://www.meetup.com/Taipei-Ethereum-Meetup/events/236337584/)
+
+- Talks
+  - zkSNARKs in Ethereum, and Baby ZoE
+    - speaker: Vernom Mee  
+    - abstract: 簡介如何借助 Zero knowledge proof 概念，處理區塊鍊上交易的隱私問題。介紹 Zero knowledge proof 中的 zkSNARKs 如何實作在 Ethereum 上，以及 Baby ZoE 。 Introduce how Zero knowledge proof deal with the privacy issues in blockchain transactions. Introduce how to integrate zkSNARKs on Ethereum, and introduce Baby ZoE.
+    - [slide](http://www.slideshare.net/FengRenTsai1/zksnarks-in-ethereum-and-baby-zoe)
+  - What's new in Metropolis
+    - speaker: Hsieh Yung-chen
+    - abstract: Metropolis, the third in a series of four planned releases for Ethereum, is coming soon. We'll revisit the roadmap of Ethereum, and see what's new in the next stage. 
+
+
 ### #13 2016-12-13 [Blockchain Application and Monetary Policy](https://www.meetup.com/Taipei-Ethereum-Meetup/events/235833454/)
 
 - Talks
