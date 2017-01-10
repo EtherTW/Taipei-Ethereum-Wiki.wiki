@@ -6,7 +6,7 @@
 
 以下是能和我們交流的方式：
 
-- [實體聚會](meetup.com/Taipei-Ethereum-Meetup/)
+- [實體聚會](https://meetup.com/Taipei-Ethereum-Meetup/)
 - 線上
   - [臉書討論團](https://www.facebook.com/groups/443751072484739/)
   - [實體聚會 Youtube 頻道](https://www.youtube.com/channel/UCVmRAQeesq4TA3rdvbz-IkQ)
