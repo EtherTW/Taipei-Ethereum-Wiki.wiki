@@ -11,7 +11,9 @@
     - [slides](https://d3vv6lp55qjaqc.cloudfront.net/items/0X2V1Y1w2g0M260n350P/EDCON17.pdf)
     - [video](https://www.youtube.com/watch?v=qpM3PMJDZ5A)
 
+### #15 2017-01-17[Dev party! Bring your device and get hands dirty](https://www.meetup.com/Taipei-Ethereum-Meetup/events/236747097/)
 
+## 2016
 
 ### #14 2016-12-27 [zkSNARKs and Ethereum next milestone: Metropolis](https://www.meetup.com/Taipei-Ethereum-Meetup/events/236337584/)
 
