@@ -1,3 +1,18 @@
+### #16 2017-03-14 [Bitmark and updates from EDCON](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238210610/)
+
+- Talks
+  - Bitmark: Property rights for the digital environment.
+    - speaker: Sean Moss-Pultz, CEO, and Christopher Hall, Head of Engineering
+    - abstract: Blockchain-based systems operate securely without the need for a central party to store information and guarantee data integrity. Diverse industries are looking towards the blockchain as an emerging technology for finance, digital assets, and digital property applications. In this presentation, Sean and Chris will review the work of the Bitmark case study – an open source consensus system for digital property. They will discuss the challenges for Bitmark’s consensus mechanism design and explain how memory-hard functions were used to facilitate such challenges.
+    - [video](https://www.youtube.com/watch?v=Ad-DRMYeUn8)
+  - Updates from EDCON
+    - speaker: Chang-Wu Chen
+    - abstract: European Ethereum Development Conference 是今年二月在歐洲的 Ethereum 開發者會議，參加的昶吾將介紹這次會議上的見聞。 
+    - [slides](https://d3vv6lp55qjaqc.cloudfront.net/items/0X2V1Y1w2g0M260n350P/EDCON17.pdf)
+    - [video](https://www.youtube.com/watch?v=qpM3PMJDZ5A)
+
+
+
 ### #14 2016-12-27 [zkSNARKs and Ethereum next milestone: Metropolis](https://www.meetup.com/Taipei-Ethereum-Meetup/events/236337584/)
 
 - Talks
