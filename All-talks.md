@@ -8,6 +8,7 @@
     - [slides](http://vitalik.ca/files/taipei.pdf)
   - Enterprise Ethereum Alliance
     - speaker: Andrew Keys
+    - [slides](https://github.com/EtherTW/Taipei-Ethereum-Wiki/raw/master/slides/ent_eth.pdf)
     - [video](https://www.youtube.com/watch?v=p5qwbOkCZSc)
 
 ### #16 2017-03-14 [Bitmark and updates from EDCON](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238210610/)
