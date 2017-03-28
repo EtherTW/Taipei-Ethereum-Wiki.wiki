@@ -10,6 +10,7 @@
     - speaker: Andrew Keys
     - [slides](https://github.com/EtherTW/Taipei-Ethereum-Wiki/raw/master/slides/ent_eth.pdf)
     - [video](https://www.youtube.com/watch?v=p5qwbOkCZSc)
+    - [some ConsenSys/Ethereum/Blockchain resources](https://docs.google.com/document/d/1-SyxclZfSvTvfqs-SSUHd4Pe9vlJtntkVAF60q6Ho4k/)
 
 ### #16 2017-03-14 [Bitmark and updates from EDCON](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238210610/)
 
