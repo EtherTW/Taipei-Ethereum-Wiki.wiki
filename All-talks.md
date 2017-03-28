@@ -1,3 +1,15 @@
+### #17 2017-03-28 [Hard problems in Cryptoeconomics](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238551983/)
+
+- Talks
+  - Hard problems in Cryptoeconomics
+    - speaker: Vitalik Buterin
+    - abstract: PoS, scalability, truth oracles, formal verification, privacy, gas limit policy and other issues
+    - [video](https://www.youtube.com/watch?v=p5qwbOkCZSc)
+    - [slides](http://vitalik.ca/files/taipei.pdf)
+  - Enterprise Ethereum Alliance
+    - speaker: Andrew Keys
+    - [video](https://www.youtube.com/watch?v=p5qwbOkCZSc)
+
 ### #16 2017-03-14 [Bitmark and updates from EDCON](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238210610/)
 
 - Talks
