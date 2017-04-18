@@ -11,6 +11,9 @@
   - [臉書討論團](https://www.facebook.com/groups/443751072484739/)
   - [實體聚會 Youtube 頻道](https://www.youtube.com/channel/UCVmRAQeesq4TA3rdvbz-IkQ)
   - [Slack](http://bit.ly/252hNY0) 邀請碼: `decentralized`
+  - [臉書粉絲頁](https://www.facebook.com/eth.taipei/)
+  - [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
+  - [Twitter](https://twitter.com/eth_taipei)
 
 ### 我想了解更多 Ethereum  
 
