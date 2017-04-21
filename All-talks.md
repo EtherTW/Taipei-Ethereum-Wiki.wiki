@@ -1,3 +1,7 @@
+### #18 2017-04 [Vega-Fund & BitcoinTalk](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238928296/)
+
+[Live streaming](https://www.youtube.com/watch?v=78MFkIkYiRA)
+
 ### #17 2017-03-28 [Hard problems in Cryptoeconomics](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238551983/)
 
 - Talks
