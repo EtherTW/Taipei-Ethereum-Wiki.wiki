@@ -8,7 +8,7 @@
 
 ## 中文類
 
-
+- 2017-04-28 [看懂 ethstats.net](https://docs.google.com/presentation/d/1K4u7q-61DODgltX9YnF60rz5r-h3c09FJpAN435YLz0/)
 - 2016-12-27 [Formal Verification](https://hackmd.io/s/H1xxp3pF0)
 - 2016-11-26 [訓練課程：如何評估多中心應用與設計智能合約架構](https://docs.google.com/presentation/d/1skVKF69RNGIrsiZR8EcXLKBZGmamNCDnldXhVx1l3fE/)
 - [區塊鏈內部培訓](https://speakerdeck.com/changwu/qu-kuai-lian-nei-bu-pei-xun) by changwu
