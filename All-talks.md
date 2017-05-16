@@ -1,5 +1,7 @@
 ### #19 2017-05-16 [Renewable Energy Application, uPort and Web3.js](https://www.meetup.com/Taipei-Ethereum-Meetup/events/239591121/)
 
+[Video](https://www.youtube.com/watch?v=JodSTrHPTHw)
+
 - 源源不絕的大平台：從再生能源數據分析到金融應用
   - by Mindi Wang
 - uPort：以太坊上的身分自主系統
