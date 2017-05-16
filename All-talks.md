@@ -1,3 +1,16 @@
+### #19 2017-05-16 [Renewable Energy Application, uPort and Web3.js](https://www.meetup.com/Taipei-Ethereum-Meetup/events/239591121/)
+
+- 源源不絕的大平台：從再生能源數據分析到金融應用
+  - by Mindi Wang
+- uPort：以太坊上的身分自主系統
+  - uPort 是一套自主的身份系統，透過智能合約所建立的無需第三方驗證的身份系統，展民將介紹 uPort 的系統設計，以及展示整個應用。
+  - by Jamie Lin
+  - [slide](https://www.slideshare.net/secret/EUsUZ3gTgRFFKv)
+  - [demo dapp](https://github.com/hcmlinj/uport-dapp)
+- 使用 Web3.js 的一些經驗
+  - Web3.js 是與 Ethereum 節點溝通用的 JavaScript 函數庫，讓使用者可以在應用程式的介面發送交易去區塊鏈上更改智能合約的變數。Ken Lin 將分享他使用上的經驗。
+  - by Ken Lin
+
 ### #18 2017-04-18 [Vega-Fund & BitcoinTalk](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238928296/)
 
 [Live streaming](https://www.youtube.com/watch?v=78MFkIkYiRA)
