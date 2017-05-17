@@ -11,6 +11,8 @@
   - [demo dapp](https://github.com/hcmlinj/uport-dapp)
 - 使用 Web3.js 的一些經驗
   - Web3.js 是與 Ethereum 節點溝通用的 JavaScript 函數庫，讓使用者可以在應用程式的介面發送交易去區塊鏈上更改智能合約的變數。Ken Lin 將分享他使用上的經驗。
+  - [slide](https://www.slideshare.net/losesong/ethereum-web3js-some-tips-for-the-developer)
+  - [sample code](https://github.com/quesalltime/ethereum_web3js_practice)
   - by Ken Lin
 
 ### #18 2017-04-18 [Vega-Fund & BitcoinTalk](https://www.meetup.com/Taipei-Ethereum-Meetup/events/238928296/)
