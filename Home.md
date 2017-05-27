@@ -34,14 +34,22 @@
 - 本維基頁面的 [學習資源整理](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Learning-Resources)
 - 技術 [常見問答](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Ethereum-%E6%8A%80%E8%A1%93-FAQ)
 
-### 我想在我的城市成立一個技術聚會
+### 我想學寫智慧合約
 
-舉辦 Meetup 十分容易，也很好開始，辦久了會有許多眉眉角角，歡迎參考我們的 [Meetup SOP](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Meetup-SOP)
+- 我們用過的 [範例程式碼](https://github.com/EtherTW/Smart-contracts)
+- 過往聚會的程式碼 [現場演示](https://www.youtube.com/playlist?list=PLYqLIBg0y8JyrXxjBZ61JCSZfSHCYT5xP)
+- 可是我不會寫程式 QQ
+
+### 我在尋找區塊鏈工作機會 或我在找尋區塊鏈人才
+
+快看我們的 [求職區](https://github.com/EtherTW/jobs/issues)！
 
 ### 我想在 Taipei Ethereum Meetup 做一個短講
 
-別猶豫了！快用 meetup 聯繫 [Taipei Ethereum Meetup](http://www.meetup.com/Taipei-Ethereum-Meetup/) 的組織者們。
+- 別猶豫了！快用 meetup 聯繫 [Taipei Ethereum Meetup](http://www.meetup.com/Taipei-Ethereum-Meetup/) 的組織者們。
+- 或寄信至 eth.taipei@gmail.com
+- 講題與 Ethereum 、加密貨幣、區塊鏈科技有關即可。
 
-或寄信至 eth.taipei@gmail.com
+### 我想在我的城市成立一個技術聚會
 
-講題與 Ethereum 、加密貨幣、區塊鏈科技有關即可。
+舉辦 Meetup 十分容易，也很好開始，辦久了會有許多眉眉角角，歡迎參考我們的 [Meetup SOP](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Meetup-SOP)
