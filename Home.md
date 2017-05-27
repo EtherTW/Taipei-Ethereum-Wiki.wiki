@@ -1,5 +1,7 @@
 # Taipei Ethereum Meetup Wiki
 
+![](https://secure.meetupstatic.com/photos/event/2/1/0/2/600_459548450.jpeg)
+
 ### Taipei Ethereum Meetup 是什麼？
 
 我們是一群加密貨幣、區塊鏈、智能契約的技術愛好者，藉由每個月舉辦數次的實體聚會促進知識交流。
