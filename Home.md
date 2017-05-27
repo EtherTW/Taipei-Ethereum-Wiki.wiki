@@ -8,8 +8,8 @@
 
 先做下面兩件事：
 
-1. **加入[臉書討論團](https://www.facebook.com/groups/443751072484739/)**
-2. **找一場日期最近的 [實體聚會](https://meetup.com/Taipei-Ethereum-Meetup/)來逛逛**
+1. **加入 [臉書討論團](https://www.facebook.com/groups/443751072484739/)**
+2. **找一場日期最近的 [實體聚會](https://meetup.com/Taipei-Ethereum-Meetup/) 來逛逛**
 
 以下是其他能和我們交流的方式：
 
