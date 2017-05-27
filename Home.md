@@ -4,18 +4,20 @@
 
 我們是一群加密貨幣、區塊鏈、智能契約的技術愛好者，藉由每個月舉辦數次的實體聚會促進知識交流。
 
-以下是能和我們交流的方式：
+先做下面兩件事：
 
-- [實體聚會](https://meetup.com/Taipei-Ethereum-Meetup/)
-- 線上
-  - [臉書討論團](https://www.facebook.com/groups/443751072484739/)
-  - [實體聚會 Youtube 頻道](https://www.youtube.com/channel/UCVmRAQeesq4TA3rdvbz-IkQ)
-  - [Slack 討論區](https://ethertw.slack.com/) 
-    - 第一次加入請在 [邀請網站](http://bit.ly/252hNY0) 輸入自己的 email 與邀請碼: `decentralized`
-    - #ico channel 有各種 ICO 評價與討論
-  - [臉書粉絲頁](https://www.facebook.com/eth.taipei/)
-  - [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
-  - [Twitter](https://twitter.com/eth_taipei)
+1. **加入[臉書討論團](https://www.facebook.com/groups/443751072484739/)**
+2. **找一場日期最近的 [實體聚會](https://meetup.com/Taipei-Ethereum-Meetup/)來逛逛**
+
+以下是其他能和我們交流的方式：
+
+- [實體聚會 Youtube 頻道](https://www.youtube.com/channel/UCVmRAQeesq4TA3rdvbz-IkQ)
+- [Slack 討論區](https://ethertw.slack.com/) 
+  - 第一次加入請在 [邀請網站](http://bit.ly/252hNY0) 輸入自己的 email 與邀請碼: `decentralized`
+  - #ico channel 有各種 ICO 評價與討論
+- [臉書粉絲頁](https://www.facebook.com/eth.taipei/)
+- [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
+- [Twitter](https://twitter.com/eth_taipei)
 
 ### 我第一次接觸 Bitcoin、區塊鏈、Ethereum
 
