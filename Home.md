@@ -21,6 +21,7 @@
 
 ### 我第一次接觸 Bitcoin、區塊鏈、Ethereum
 
+- 我有 30 秒： [TODO]
 - 我有十分鐘： [TODO]
 - 我有一個小時：[陳昶吾 | A Tour of Ethereum Ecosystem](https://www.youtube.com/watch?v=uFBu2P1mwFU)
 - 我有幾個小時：[徐粲邦讀 Mastering Bitcoin](https://medium.com/taipei-ethereum-meetup/bitcoin/home)
