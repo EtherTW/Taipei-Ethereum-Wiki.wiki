@@ -17,6 +17,13 @@
   - [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
   - [Twitter](https://twitter.com/eth_taipei)
 
+### 我第一次接觸 Bitcoin、區塊鏈、Ethereum
+
+- 我有十分鐘： [TODO]
+- 我有一個小時：[陳昶吾 | A Tour of Ethereum Ecosystem](https://www.youtube.com/watch?v=uFBu2P1mwFU)
+- 我有幾個小時：[徐粲邦讀 Mastering Bitcoin](https://medium.com/taipei-ethereum-meetup/bitcoin/home)
+- 我只有幾分鐘，而且我只想挖礦： [GPU 多顯卡雙挖的基本姿勢（上）](https://medium.com/taipei-ethereum-meetup/gpu-%E5%A4%9A%E9%A1%AF%E5%8D%A1%E9%9B%99%E6%8C%96%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%A7%BF%E5%8B%A2-%E4%B8%8A-b016adb5f2eb)
+
 ### 我想了解更多 Ethereum  
 
 - 這個聚會所有過去的講題、投影片、影片，全部整理在這個頁面： [All talks](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/All-talks)
