@@ -11,7 +11,7 @@
 - 2017-05-10 [Oracle](https://www.slideshare.net/iisaintz/oracle-introduction-75876429) by yaohsin
 - 2017-05-10 [观点 | 为什么即使多数的Dapps会失败，我还是看好以太坊](http://mp.weixin.qq.com/s/Qq6H5K2rpfZjjV3fVL_vug)
 - 2017-04-28 [看懂 ethstats.net](https://docs.google.com/presentation/d/1K4u7q-61DODgltX9YnF60rz5r-h3c09FJpAN435YLz0/)
-- 2017-03-20 [區塊鏈如何幫助音樂人](http://www.pochang.com/blog/2017/03/20/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%A6%82%E4%BD%95%E5%B9%AB%E5%8A%A9%E9%9F%B3%E6%A8%82%E4%BA%BA/)
+- 2017-03-20 [區塊鏈如何幫助音樂人](http://www.pochang.com/blog/2017/03/20/%E5%8D%80%E5%A1%8A%E9%8F%88%E5%A6%82%E4%BD%95%E5%B9%AB%E5%8A%A9%E9%9F%B3%E6%A8%82%E4%BA%BA/) by 柏蒼
 - 2016-12-27 [Formal Verification](https://hackmd.io/s/H1xxp3pF0)
 - 2016-11-26 [訓練課程：如何評估多中心應用與設計智能合約架構](https://docs.google.com/presentation/d/1skVKF69RNGIrsiZR8EcXLKBZGmamNCDnldXhVx1l3fE/)
 - [區塊鏈內部培訓](https://speakerdeck.com/changwu/qu-kuai-lian-nei-bu-pei-xun) by changwu
