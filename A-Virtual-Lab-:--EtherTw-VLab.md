@@ -8,11 +8,12 @@ Besides the Taipei Ethereum Meetup, we would like to have a virtual team in Taiw
 
 Welcome to join us. Everyone can initial a project to lead and manage it and you can create a repo in etherTW on github for people to join the development.
 
-歡迎任何有興趣的人, 參加我們虛擬實驗室. 任何人都可以自願發起專案, 但必須順便當頭, 以及管理開專案. 並把專案代碼與文件, 都以 github.com repo 方式做版本控管, 藉此邀請其他隊員共同開發.
+歡迎任何有興趣的人, 參加我們虛擬實驗室. 任何人都可以自願發起專案, 但必須順便當頭, 以及管理開專案. 並把專案程式代碼與文件, 都以 github repo 方式做版本控管, 藉此邀請其他隊員共同開發.
+
 
 # Team Members (in alphabetical order)
 
-虛擬團隊隊員 (以英文字母順序排列)
+隊員 (以英文字母順序排列)
 
 * Ming-der Wang <ming@log4analytics.com> (https://www.linkedin.com/in/mingderwang/)
 
