@@ -52,3 +52,7 @@
 ### 我想在我的城市成立一個技術聚會
 
 舉辦 Meetup 十分容易，也很好開始，辦久了會有許多眉眉角角，歡迎參考我們的 [Meetup SOP](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Meetup-SOP)
+
+### 有其他想說的建議嗎？
+
+發個 [issue](https://github.com/EtherTW/Taipei-Ethereum-Wiki/issues) 和我們反應吧
