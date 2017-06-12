@@ -8,6 +8,8 @@
 
 ## 中文類
 
+- 2017-06-09 [PoS: 環保又安全的
+區塊鏈共識機制](https://docs.google.com/presentation/d/1KJg0VWIpoaiEag16JiedJ6acHCORydmrEShMR-swyVg/edit?usp=sharing)
 - 2017-05-10 [Oracle](https://www.slideshare.net/iisaintz/oracle-introduction-75876429) by yaohsin
 - 2017-05-10 [观点 | 为什么即使多数的Dapps会失败，我还是看好以太坊](http://mp.weixin.qq.com/s/Qq6H5K2rpfZjjV3fVL_vug)
 - 2017-04-28 [看懂 ethstats.net](https://docs.google.com/presentation/d/1K4u7q-61DODgltX9YnF60rz5r-h3c09FJpAN435YLz0/)
