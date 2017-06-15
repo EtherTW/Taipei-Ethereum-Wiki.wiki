@@ -8,6 +8,7 @@
 
 ## 中文類
 
+- 2017-06-15 [簡易的比特幣錢包管理與公私鑰概念調查 (Bitcoin wallet management and basic keys/addresses survey)](http://mohohan.com/91)
 - 2017-06-09 [PoS: 環保又安全的
 區塊鏈共識機制](https://docs.google.com/presentation/d/1KJg0VWIpoaiEag16JiedJ6acHCORydmrEShMR-swyVg/edit?usp=sharing) by 智程
 - 2017-05-10 [Oracle](https://www.slideshare.net/iisaintz/oracle-introduction-75876429) by yaohsin
