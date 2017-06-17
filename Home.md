@@ -15,6 +15,7 @@
 - [Slack 討論區](https://ethertw.slack.com/) 
   - 第一次加入請在 [邀請網站](http://bit.ly/252hNY0) 輸入自己的 email 與邀請碼: `decentralized`
   - #ico channel 有各種 ICO 評價與討論
+  - #101 有高手帶新手教學
 - [臉書粉絲頁](https://www.facebook.com/eth.taipei/)
 - [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
 - [Twitter](https://twitter.com/eth_taipei)
@@ -38,6 +39,7 @@
 - 我們用過的 [範例程式碼](https://github.com/EtherTW/Smart-contracts) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/Smart-contracts.svg)](https://travis-ci.org/EtherTW/Smart-contracts)
 - 過往聚會的程式碼 [現場演示](https://www.youtube.com/playlist?list=PLYqLIBg0y8JyrXxjBZ61JCSZfSHCYT5xP)
 - 可是我不會寫程式：訂定自己學習的目標、試著寫 [一個小時](https://code.org/learn) 、再練習 [寫一些程式碼](https://www.codecademy.com/learn/python) ，接著找人問問下一步。
+- 到 slack #101 頻道。
 
 ### 我在尋找區塊鏈工作機會 或我在找尋區塊鏈人才
 
