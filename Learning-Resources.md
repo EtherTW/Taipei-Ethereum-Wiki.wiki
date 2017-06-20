@@ -32,7 +32,6 @@
 - [Minimum Viable Block Chain](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/): 從頭實做一個區塊鏈，想 Learn it hard way 的可從這邊開始
 - Illinois 開設之 [ECE/CS 598AM: Cryptocurrency Security, Fall 2016](http://soc1024.ece.illinois.edu/teaching/ece598am/fall2016/)
 - [Bitcoin and Cryptocurrency Technologies](http://bitcoinbook.cs.princeton.edu/) 是 Coursera 課程Bitcoin and Cryptocurrency Technologies 的書和上課影片
-- [Understanding Ethereum](https://github.com/juinc/tilap/blob/master/books/understanding_ethereum.pdf) (pdf) 這份報告有許多名詞解釋，適合初學者理解 Ethereum 生態
 
 # 影片類
 
