@@ -8,6 +8,8 @@
 
 ## 中文類
 
+- 2017-06-22 [Re: [求助] Ethereum-based token 的概念?](https://www.ptt.cc/bbs/DigiCurrency/M.1498097273.A.69D.html) by TomSoong
+- 2017-06-20 [Re: [閒聊] ETH asics要出了](https://www.ptt.cc/bbs/DigiCurrency/M.1497961388.A.E9B.html) by TomSoong
 - 2017-06-15 [簡易的比特幣錢包管理與公私鑰概念調查 (Bitcoin wallet management and basic keys/addresses survey)](http://mohohan.com/91)
 - 2017-06-09 [PoS: 環保又安全的
 區塊鏈共識機制](https://docs.google.com/presentation/d/1KJg0VWIpoaiEag16JiedJ6acHCORydmrEShMR-swyVg/edit?usp=sharing) by 智程
