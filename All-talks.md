@@ -1,3 +1,5 @@
+[暫停維護，徵求維護者]
+
 ### #19 2017-05-16 [Renewable Energy Application, uPort and Web3.js](https://www.meetup.com/Taipei-Ethereum-Meetup/events/239591121/)
 
 [Video](https://www.youtube.com/watch?v=JodSTrHPTHw)
@@ -202,14 +204,4 @@ Tom Soong 是台灣第一家礦機公司 AlcheMiner 創辦人，這次將介紹�
     - [slide](http://slides.com/ming-derwang/solidity-tutorial#/)
   - Proof of Stake 機制介紹
     - by 吳泰霖
-    - [slide](https://docs.google.com/presentation/d/127jMzY4FstuyGTeF0e_2w6TFg0xTw-HSRd0BILwo6Ms/)
-
-### #1 2016-04-01 [認識區塊鏈貨幣 Ethereum](http://www.meetup.com/Taipei-Ethereum-Meetup/events/227907839/)
-
-- Talks:
-  - Ethereum 基礎介紹 
-    - by Ming-Der Wang
-    - [slide](http://slides.com/ming-derwang/deck-1#/)
-  - 介紹 Ethereum 正確發音，區塊鏈 101 與生字介紹
-    - by 梁智程
-    - [slide](http://slides.com/chih-chengliang/blockchain_intro#/)
+    - [slide](https://docs.google.com/presentation/d/127jMzY4FstuyGTeF0e_2w6TFg0xTw-
