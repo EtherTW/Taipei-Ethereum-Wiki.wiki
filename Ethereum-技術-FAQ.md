@@ -31,4 +31,46 @@
 
 回答：不會的，此時程式會更改 header 中的其他欄位，例如 timestamp 會改為重新計算時當前的時間戳，或者修改區塊內的所有交易順序，導致 header 中的 merkle root 數值變動，如此就可以解決 nonce 嘗試數量不足的問題。
 
+### 32 bits 的 `nonce` 用光了, `nonce` 還找不到 PoW 的解怎麼辦?
+
+1. 調整 coinbase 裡面的 `nExtraNonce` 欄位, 重新計算
+2. 調整 `block` 的 `timestamp`, 重新計算
+3. 調整 `tx_list` 達到變動 `merkle root's hash`, 重新計算
+
+Bitcoin Protocol 沒有硬性規定要怎麼做
+
+### What is the extranonce?
+
+> A solo miner increments Nonce until it overflows. Then it increments extraNonce and resets Nonce. extraNonce is located in the coinbase transaction, so changing it alters the Merkle root. extraNonce is reset based on the time.
+
+example:
+
+礦工獎勵來自 `coinbase transaction`, 而 a coinbase transaction, 長得像這樣
+
+```
+{
+   ...
+    "vin" : [
+        {
+            "coinbase" : "03443b0403858402062f503253482f",
+            "sequence" : 4294967295
+        }
+    ],
+   ...
+}
+```
+
+`coinbase` 可以拆解如下
+
+```
+03 = push 3 bytes onto the stack
+443b04 = 3 bytes pushed onto the stack <-- Block index
+03 = push 3 bytes onto the stack
+858402 = 3 bytes pushed onto the stack <-- The extranonce
+06 = push 6 bytes onto the stack
+2f503253482f = 6 bytes pushed onto the stack <-- arbitrary data
+```
+
+> 不過在每一版的 `extranonce` 都有變異, 所以要確認版號
+
 原始碼參考: https://github.com/bitcoin/bitcoin/blob/00350bd6db91545c9d307733448af9432ee151c7/src/rpc/mining.cpp
