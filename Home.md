@@ -37,7 +37,7 @@
 
 ### 我想學寫智慧合約
 
-- 我們用過的 [範例程式碼](https://github.com/EtherTW/Smart-contracts) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/Smart-contracts.svg)](https://travis-ci.org/EtherTW/Smart-contracts)
+- 我們用過的 [範例程式碼](https://github.com/EtherTW/Smart-contracts) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/LogoVote2017.svg)](https://travis-ci.org/EtherTW/LogoVote2017)
 - 過往聚會的程式碼 [現場演示](https://www.youtube.com/playlist?list=PLYqLIBg0y8JyrXxjBZ61JCSZfSHCYT5xP)
 - 可是我不會寫程式：訂定自己學習的目標、試著寫 [一個小時](https://code.org/learn) 、再練習 [寫一些程式碼](https://www.codecademy.com/learn/python) ，接著找人問問下一步。
 - 到 slack #101 頻道。
