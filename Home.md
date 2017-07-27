@@ -1,6 +1,6 @@
 # Taipei Ethereum Meetup Wiki
 
-![](https://raw.githubusercontent.com/EtherTW/Logo/master/png/icon_black.png =200x200)
+![](https://raw.githubusercontent.com/EtherTW/Logo/master/png/icon_black.png | width=200)
 
 ### Taipei Ethereum Meetup 是什麼？
 
