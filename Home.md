@@ -26,8 +26,8 @@ Logo by Ning@insowe.com
 
 ### 我第一次接觸 Bitcoin、區塊鏈、Ethereum
 
-- 我有 30 秒： [TODO]
-- 我有十分鐘： [TODO]
+- 我有 30 秒： [TODO 歡迎貢獻]
+- 我有十分鐘： [TODO 歡迎貢獻]
 - 我有一個小時：[陳昶吾 | A Tour of Ethereum Ecosystem](https://www.youtube.com/watch?v=uFBu2P1mwFU)
 - 我有幾個小時：[徐粲邦讀 Mastering Bitcoin](https://medium.com/taipei-ethereum-meetup/bitcoin/home)
 - 我只有幾分鐘，而且我只想挖礦： [GPU 多顯卡雙挖的基本姿勢（上）](https://medium.com/taipei-ethereum-meetup/gpu-%E5%A4%9A%E9%A1%AF%E5%8D%A1%E9%9B%99%E6%8C%96%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%A7%BF%E5%8B%A2-%E4%B8%8A-b016adb5f2eb)
@@ -42,7 +42,7 @@ Logo by Ning@insowe.com
 ### 我想學寫智慧合約
 
 - Geth 私鏈、 solidity 簡易上手： [Beginner’s guide to Ethereum](https://medium.com/taipei-ethereum-meetup/a-complete-guide-on-building-a-smart-contract-on-a-private-net-in-ethereum-726851c7c044) 系列
-- 我們用過的 [範例程式碼](https://github.com/EtherTW/Smart-contracts) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/LogoVote2017.svg)](https://travis-ci.org/EtherTW/LogoVote2017)
+- 我們用過的 [範例程式碼](https://github.com/EtherTW/LogoVote2017) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/LogoVote2017.svg)](https://travis-ci.org/EtherTW/LogoVote2017)
 - 過往聚會的程式碼 [現場演示](https://www.youtube.com/playlist?list=PLYqLIBg0y8JyrXxjBZ61JCSZfSHCYT5xP)
 - 可是我不會寫程式：訂定自己學習的目標、試著寫 [一個小時](https://code.org/learn) 、再練習 [寫一些程式碼](https://www.codecademy.com/learn/python) ，接著找人問問下一步。
 - 到 slack #101 頻道。
