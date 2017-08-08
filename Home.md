@@ -50,7 +50,7 @@ Logo by Ning@insowe.com
 
 ### 我在尋找區塊鏈工作機會 或我在找尋區塊鏈人才
 
-快看我們的 [求職區](https://github.com/EtherTW/jobs/issues)！
+快看我們的 [求職區](https://github.com/EtherTW/jobs/issues)！ [![GitHub issues](https://img.shields.io/github/issues/EtherTW/Jobs.svg?label=jobs)](https://github.com/EtherTW/Jobs/issues)
 
 ### 我想在 Taipei Ethereum Meetup 做一個短講
 
