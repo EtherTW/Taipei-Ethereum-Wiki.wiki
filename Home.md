@@ -41,7 +41,8 @@ Logo by Ning@insowe.com
 
 ### 我想學寫智慧合約
 
-- Geth 私鏈、 solidity 簡易上手： [李婷婷 Beginner’s guide to Ethereum](https://medium.com/taipei-ethereum-meetup/a-complete-guide-on-building-a-smart-contract-on-a-private-net-in-ethereum-726851c7c044) 系列
+- 錢包、測試網路、私有網路： [Yuren Ju | Ethereum Smart Contract 入門雜談](https://medium.com/taipei-ethereum-meetup/ethereum-smart-contract-%E5%85%A5%E9%96%80%E9%9B%9C%E8%AB%87-59a6398f03c)
+- Geth 私鏈、 solidity 簡易上手： [李婷婷 | Beginner’s guide to Ethereum](https://medium.com/taipei-ethereum-meetup/a-complete-guide-on-building-a-smart-contract-on-a-private-net-in-ethereum-726851c7c044) 系列
 - Dapp 完整開發流程 [Yao-Hsin Chen | Ethereum Dapp Tutorial — Push Button](https://medium.com/taipei-ethereum-meetup/ethereum-dapp-tutorial-push-button-cae3810086a4)
 - 我們用過的 [範例程式碼](https://github.com/EtherTW/LogoVote2017) [![GitHub stars](https://img.shields.io/github/stars/EtherTW/Smart-contracts.svg?style=social&label=Star)](https://github.com/EtherTW/Smart-contracts) [![Travis](https://img.shields.io/travis/EtherTW/LogoVote2017.svg)](https://travis-ci.org/EtherTW/LogoVote2017)
 - 過往聚會的程式碼 [現場演示](https://www.youtube.com/playlist?list=PLYqLIBg0y8JyrXxjBZ61JCSZfSHCYT5xP)
