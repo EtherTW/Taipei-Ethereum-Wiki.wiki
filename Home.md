@@ -56,7 +56,8 @@ Logo by Ning@insowe.com
 
 ### 我想在 Taipei Ethereum Meetup 做一個短講
 
-- 別猶豫了！快用 meetup 聯繫 [Taipei Ethereum Meetup](http://www.meetup.com/Taipei-Ethereum-Meetup/) 的組織者們。
+- 別猶豫了！快開個 [issue](https://github.com/EtherTW/talks/issues/) 投稿
+- 或用 meetup 聯繫 [Taipei Ethereum Meetup](http://www.meetup.com/Taipei-Ethereum-Meetup/) 的組織者們。
 - 或寄信至 eth.taipei@gmail.com
 - 講題與 Ethereum 、加密貨幣、區塊鏈科技有關即可。
 
