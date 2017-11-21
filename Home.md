@@ -19,8 +19,8 @@ Logo by Ning@insowe.com
 - [Slack 討論區](https://ethertw.slack.com/) 
   - 第一次加入請在 [邀請網站](http://bit.ly/252hNY0) 輸入自己的 email 與邀請碼: `decentralized`
   - #source-code 有源碼討論
-  - #ico channel 有各種 ICO 評價與討論
   - #101 有高手帶新手教學
+  - #blog 有比較重要的文章 rss 訂閱
 - [臉書粉絲頁](https://www.facebook.com/eth.taipei/)
 - [Medium 專欄](https://medium.com/taipei-ethereum-meetup)
 - [Twitter](https://twitter.com/eth_taipei)
