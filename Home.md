@@ -29,6 +29,7 @@ Logo by Ning@insowe.com
 
 - 我有 30 秒： [TODO 歡迎貢獻]
 - 我有十分鐘： [王銘德, 建議看(如何用筆和紙在荒島上運行區塊鏈)- Google 中譯](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=zh-TW&u=https://hackernoon.com/how-to-run-a-blockchain-on-a-deserted-island-with-pen-and-paper-899949ec555b%3Fgi%3Dfe27e901abb8&xid=17259,15700002,15700022,15700124,15700149,15700168,15700186,15700190,15700201,15700208&usg=ALkJrhhv_wEcy9MhfU_yiucox7FO2eTMvw)
+- 我有十分鐘： [juinc | 快速搞懂區塊鏈](https://github.com/EtherTW/Taipei-Ethereum-Wiki/blob/master/slides/introduction_to_blockchain.pdf)
 - 我有一個小時：[陳昶吾 | A Tour of Ethereum Ecosystem](https://www.youtube.com/watch?v=uFBu2P1mwFU)
 - 我有幾個小時：[徐粲邦讀 Mastering Bitcoin](https://medium.com/taipei-ethereum-meetup/bitcoin/home)
 - 我只有幾分鐘，而且我只想挖礦： [GPU 多顯卡雙挖的基本姿勢（上）](https://medium.com/taipei-ethereum-meetup/gpu-%E5%A4%9A%E9%A1%AF%E5%8D%A1%E9%9B%99%E6%8C%96%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%A7%BF%E5%8B%A2-%E4%B8%8A-b016adb5f2eb)
