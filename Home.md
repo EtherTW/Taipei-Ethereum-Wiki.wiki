@@ -27,8 +27,6 @@ Logo by Ning@insowe.com
 
 ### 我第一次接觸 Bitcoin、區塊鏈、Ethereum
 
-- 我有 30 秒： [TODO 歡迎貢獻]
-- 我有十分鐘： [王銘德, 建議看(如何用筆和紙在荒島上運行區塊鏈)- Google 中譯](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=zh-TW&u=https://hackernoon.com/how-to-run-a-blockchain-on-a-deserted-island-with-pen-and-paper-899949ec555b%3Fgi%3Dfe27e901abb8&xid=17259,15700002,15700022,15700124,15700149,15700168,15700186,15700190,15700201,15700208&usg=ALkJrhhv_wEcy9MhfU_yiucox7FO2eTMvw)
 - 我有十分鐘： [juinc | 快速搞懂區塊鏈](https://github.com/EtherTW/Taipei-Ethereum-Wiki/blob/master/slides/introduction_to_blockchain.pdf)
 - 我有一個小時：[陳昶吾 | A Tour of Ethereum Ecosystem](https://www.youtube.com/watch?v=uFBu2P1mwFU)
 - 我有幾個小時：[徐粲邦讀 Mastering Bitcoin](https://medium.com/taipei-ethereum-meetup/bitcoin/home)
