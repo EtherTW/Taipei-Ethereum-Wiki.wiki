@@ -41,6 +41,8 @@ Logo by Ning@insowe.com
 - 本維基頁面的 [學習資源整理](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Learning-Resources)
 - [當個使用者](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Be-a-Ether-user)
 - 技術 [常見問答](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Ethereum-%E6%8A%80%E8%A1%93-FAQ)
+- Ethereum 目前最新的研究議題 [ethresear.ch](https://ethresear.ch/)
+
 
 ### 我想學寫智慧合約
 
