@@ -67,6 +67,10 @@ Logo by Ning@insowe.com
 
 舉辦 Meetup 十分容易，也很好開始，辦久了會有許多眉眉角角，歡迎參考我們的 [Meetup SOP](https://github.com/EtherTW/Taipei-Ethereum-Wiki/wiki/Meetup-SOP)
 
+### 我有活動希望可以跟 TEM 合作
+
+請透過 Facebook Messenger 聯絡 [TEM 粉絲專頁](https://www.facebook.com/eth.taipei/) 討論相關議題，如果你希望 TEM 做為合作夥伴在媒體、網站等處露出，請參考 [[掛名活動準則|掛名活動準則-(draft)]]
+
 ### 有其他想說的建議嗎？
 
 發個 [issue](https://github.com/EtherTW/Taipei-Ethereum-Wiki/issues) 和我們反應吧
