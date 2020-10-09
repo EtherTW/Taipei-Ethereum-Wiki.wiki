@@ -74,3 +74,6 @@ Logo by Ning@insowe.com
 ### 有其他想說的建議嗎？
 
 發個 [issue](https://github.com/EtherTW/Taipei-Ethereum-Wiki/issues) 和我們反應吧
+
+### First Gitcoin KUDO for Taipei Ethereum Meetup is minted in 2020
+https://gitcoin.co/kudos/20736/taipei_ethereum_meetup
