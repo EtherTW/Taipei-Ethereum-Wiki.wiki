@@ -75,8 +75,8 @@ Logo by Ning@insowe.com
 
 發個 [issue](https://github.com/EtherTW/Taipei-Ethereum-Wiki/issues) 和我們反應吧
 
-### First Gitcoin KUDO for Taipei Ethereum Meetup is minted in 2020
-You can order from directly from [here](https://gitcoin.co/kudos/20736/taipei_ethereum_meetup).
+### The First Gitcoin KUDO for Taipei Ethereum Meetup is released in 2020
+You can order directly from [here](https://gitcoin.co/kudos/20736/taipei_ethereum_meetup).
 
 <img src="https://gitcoin.co/dynamic/kudos/20736/taipei_ethereum_meetup"  width="200" height="220" />
 
